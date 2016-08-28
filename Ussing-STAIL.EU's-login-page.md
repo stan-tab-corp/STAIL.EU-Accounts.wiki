@@ -30,3 +30,13 @@ array(
 );
 ```
 This values are just for the example !
+
+## Verifying the connected user
+
+When the user pressed the button login he will be redirected to your website with a code inserted in your url!
+In order to get the user's username you will have to call the function `verifyLogin()` with the code (`?code=0246d56df31df86df1d46fd4df46d43f16d46d`) in parameter.
+
+This function will return you the username of the user if everything is ok, if something gone wrong this function will throw you an error.
+
+After verified your user you will can create him a session !
+ 
