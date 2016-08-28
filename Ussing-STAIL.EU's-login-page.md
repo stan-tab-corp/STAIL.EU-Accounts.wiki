@@ -11,7 +11,7 @@ To use STAIL.EU's login page you have two solutions:
 4. `logo` which is the url to your logo in 100x100
 5. `btnColor` which is the color of the login / register button
 6. `borderColor` which is the color of the border of the login / register button
-7. `lang` is the language in that the page will be displayed ! **AVAILABLE :** _fr_, _en_ More soon !
+7. `lang` is the language in that the page will be displayed ! **AVAILABLE :** _fr_ More soon !
 
 ### How to make the array
 
