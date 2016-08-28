@@ -29,3 +29,4 @@ array(
     "lang" => "fr"
 );
 ```
+This values are just for the example !
