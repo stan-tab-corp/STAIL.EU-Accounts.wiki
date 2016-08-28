@@ -18,7 +18,7 @@ To use STAIL.EU's login page you have two solutions:
 To make the array is very simple you just have to put the parameter name has a key and the value you want has a value !
 
 **Example :** 
-`array(
+```array(
     "next" => "https://example.com/",
     "background => "https://example.com/img/background_login.png",
     "backgroundColor" => "03a9f4",
@@ -26,4 +26,4 @@ To make the array is very simple you just have to put the parameter name has a k
     "btnColor" => "4caf50",
     "borderColor" => "2e7d32",
     "lang" => "fr"
-);`
+);```
