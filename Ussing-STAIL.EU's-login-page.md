@@ -2,3 +2,13 @@ To use STAIL.EU's login page you have two solutions:
 
 1. First you do it without the library by redirecting your users to `https://accounts.stail.eu/` and you will need to add an parameter who is the redirection URL `?next=` with your url parsed by the php's function `urlencode()` You can add other parameters, they will be listed below.
 2. You can use the library by calling the function `createUrl()` you will have to give an array as parameter. How to make this array is listed below !
+
+### The parameters 
+
+1. `next` which is the url to redirect the user after login or register
+2. `background` which is an url to an image who it will display has background
+3. `backgroundColor` which is the back color of the login form
+4. `logo` which is the url to your logo in 100x100
+5. `btnColor` which is the color of the login / register button
+6. `borderColor` which is the color of the border of the login / register button
+7. `lang` is the language in that the page will be displayed ! **AVAILABLE :** _fr_, _en_ More soon !
