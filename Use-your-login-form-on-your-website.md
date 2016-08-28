@@ -9,3 +9,9 @@
 </form>
 ```
 2. When form submited call the php function `login($_POST['user'], $_POST['pass'])` it will return you `true` if the user can be connected and `false` if there is an error like Bad Username or password !
+
+## Register
+
+Do the exact same thing as Login but call the function `register()` instead `login()`
+
+# **WARNING THE USERNAME MUST RESPECT THE PATTERN WHICH IS _START WITH A LETTER, BETWEEN 3 AND 25 CHARACTERS WHIT ONLY UNDERSCORE AND HYPHENS_ ! IF YOU DO NOT RESPECT THE PATTERN THE ACCOUNTS WILL BE DELETED AND YOUR WEBSITE BANNED !**
