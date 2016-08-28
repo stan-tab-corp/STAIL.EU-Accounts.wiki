@@ -12,3 +12,18 @@ To use STAIL.EU's login page you have two solutions:
 5. `btnColor` which is the color of the login / register button
 6. `borderColor` which is the color of the border of the login / register button
 7. `lang` is the language in that the page will be displayed ! **AVAILABLE :** _fr_, _en_ More soon !
+
+### How to make the array
+
+To make the array is very simple you just have to put the parameter name has a key and the value you want has a value !
+
+**Example :** 
+`array(
+    "next" => "https://example.com/",
+    "background => "https://example.com/img/background_login.png",
+    "backgroundColor" => "03a9f4",
+    "logo" => "https://example.com/img/logo.png",
+    "btnColor" => "4caf50",
+    "borderColor" => "2e7d32",
+    "lang" => "fr"
+);`
