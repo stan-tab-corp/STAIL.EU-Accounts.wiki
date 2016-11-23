@@ -22,6 +22,6 @@
 [Change an user's password](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-an-user's-password)
 
 ***
-[Check if an user if verified](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Check-if-an-user-if-verified)
+[Check if an user if verified](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Check-if-an-user-is-verified)
 
 [Ask to verify an user](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Ask-to-verify-an-user)
