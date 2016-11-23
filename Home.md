@@ -5,6 +5,6 @@ You have to download the APi (of course) & add it to your project
 
 PHP `require 'STAILEUAccounts.php';`
 
-### Codes Examples
+## Codes Examples
 
 Comming soon...
