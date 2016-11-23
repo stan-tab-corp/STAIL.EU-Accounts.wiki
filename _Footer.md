@@ -1,1 +1,1 @@
-(C) [STAN-TAb Corp.](https://stantabcorp.com) 2014 - 2016 All rights reserved • [https://accounts.stail.eu](https://accounts.stail.eu)
+(C) [STAN-TAb Corp.](https://stantabcorp.com) 2014 - 2016 All rights reserved • [https://stail.eu](https://stail.eu)
