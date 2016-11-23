@@ -8,3 +8,5 @@ PHP `require 'STAILEUAccounts.php';`
 ## Codes Examples
 
 Comming soon...
+
+## Good use terms
