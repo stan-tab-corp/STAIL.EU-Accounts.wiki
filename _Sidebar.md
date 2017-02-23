@@ -23,7 +23,9 @@
 
 ***
 [Get a user's email address](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Get-a-user's-email-address)
+
 [Change a user's email address](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-a-user's-email-address)
+
 [Change a user's phone number](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-a-user's-phone-number)
 
 ***
