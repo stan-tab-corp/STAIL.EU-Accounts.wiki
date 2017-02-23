@@ -2,6 +2,7 @@ Here you will learn how to use STAIL.EU Accounts
 
 ## Instalation
 
+With composer:
 `composer require stan-tab-corp/staileu-accounts`
 
 
