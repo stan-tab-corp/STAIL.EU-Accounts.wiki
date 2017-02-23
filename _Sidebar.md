@@ -21,3 +21,10 @@
 
 [Change a user's password](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-an-user's-password)
 
+***
+[Get a user's email address](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Get-a-user's-email-address)
+[Change a user's email address](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-a-user's-email-address)
+[Change a user's phone number](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Change-a-user's-phone-number)
+
+***
+[Get all the users registered on your website or app](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Get-all-the-users-registered-on-your-website-or-app)
