@@ -1,4 +1,4 @@
-# Table of contents  
+# Table of content
 [Home](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki)
 
 ***
