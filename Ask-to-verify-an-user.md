@@ -1,1 +1,0 @@
-The wiki is comming for this function, please instead refer to phpDoc in the file.
