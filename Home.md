@@ -11,7 +11,7 @@ With composer:
 ```
 <?php 
   require 'vendor/autoload.php';
-  $stail = new STAILEUAccounts("YOU APP KEY"); // Get an App key on https://stail.eu/profil/developer
+  $stail = new STAILEUAccounts("YOU APP PRIVATE KEY"); // Get an App key on https://stail.eu/profil/developer
 ```
 And you're ready to go! 
 
