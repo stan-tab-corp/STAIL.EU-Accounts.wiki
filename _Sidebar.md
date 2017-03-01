@@ -2,7 +2,9 @@
 [Home](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki)
 
 ***
-[How to perfom login](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/How-to-perfom-login)
+[Login or Register with STAIL.EU's page](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/Login-or-Register-with-STAIL.EU's-page)
+
+[How to perform login](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/How-to-perfom-login)
 
 [How to register a user](https://github.com/stan-tab-corp/STAIL.EU-Accounts/wiki/How-to-register-an-user)
 
