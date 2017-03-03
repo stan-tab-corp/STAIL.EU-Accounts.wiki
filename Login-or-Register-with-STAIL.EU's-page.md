@@ -5,7 +5,7 @@ To use the STAIL.EU Accounts' page you have to call two functions.
 ## Getting the login page URL
 
 In order to get the URL call the function called `loginForm()` is which you have to specify the URL you want the user to be redirected after he logged in.
-The url is **https://accounts.stail.eu/login?key=_YOUR PUBLIC APP KEY_&redir=_YOUR URL ENCODED_**.
+The URL is **https://accounts.stail.eu/login?key=YOUR PUBLIC APP KEY&redir=YOUR URL ENCODED**.
 
 ## Verify the login
 
