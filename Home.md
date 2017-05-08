@@ -13,6 +13,6 @@ With composer:
 ```
 <?php 
   require 'vendor/autoload.php';
-  $stail = new STAILEUAccounts("YOU APP PRIVATE KEY"); // Get an App key on https://stail.eu/profil/developer
+  $stail = new STAILEUAccounts("YOUR APP PRIVATE KEY", "YOUR APP PUBLIC KEY"); // Get an App key on https://stail.eu/profil/developer
 ```
 And you're ready to go! 
