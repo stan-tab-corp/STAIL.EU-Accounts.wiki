@@ -24,7 +24,7 @@ This function will return you `true` or `false`
 
 	if(isset($_GET['c-sa'])){
 		$uuid = $stail->checkLogin($_GET['c-sa']);
-		if($uuid == false){
+		if($uuid != false){
 			$_SESSION['uuid'] = $uuid;
 		}
 	}
